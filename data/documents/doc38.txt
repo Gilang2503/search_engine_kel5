@@ -1,0 +1,9 @@
+Robotika adalah cabang teknologi yang berfokus pada pengembangan mesin pintar yang mampu melakukan tugas manusia. 
+Dalam industri manufaktur, robot digunakan untuk meningkatkan efisiensi produksi, mengurangi kesalahan, dan mempercepat proses kerja. 
+Di bidang kesehatan, robot hadir dalam bentuk alat bedah presisi yang membantu dokter melakukan operasi dengan tingkat akurasi tinggi. 
+Kehadiran robot juga mulai merambah ke layanan publik, seperti robot pelayanan di restoran atau hotel.
+
+Namun, perkembangan robotika menimbulkan kekhawatiran terkait hilangnya lapangan kerja dan ketergantungan pada teknologi.
+Masyarakat perlu beradaptasi dengan perubahan ini melalui peningkatan keterampilan dan pendidikan yang relevan. 
+Robotika seharusnya tidak dilihat sebagai ancaman, melainkan sebagai peluang untuk menciptakan pekerjaan baru di bidang desain, pemrograman, dan pemeliharaan sistem robot. 
+Dengan pendekatan yang tepat, robotika dapat menjadi mitra manusia dalam membangun masa depan yang lebih produktif dan efisien

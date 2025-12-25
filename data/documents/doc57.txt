@@ -1,0 +1,7 @@
+Blockchain adalah teknologi penyimpanan data terdistribusi yang aman dan transparan. 
+Setiap transaksi dicatat dalam blok yang saling terhubung, sehingga sulit untuk dimanipulasi. 
+Blockchain digunakan dalam cryptocurrency, sistem keuangan, dan bahkan rantai pasok untuk meningkatkan transparansi.
+
+Namun, blockchain juga menghadapi tantangan seperti konsumsi energi yang tinggi dan regulasi yang belum jelas. 
+Meski begitu, banyak sektor yang mulai mengadopsi teknologi ini karena keamanannya. 
+Dengan pengembangan lebih lanjut, blockchain dapat menjadi fondasi bagi sistem digital yang lebih terpercaya.

@@ -1,0 +1,7 @@
+Augmented Reality (AR) adalah teknologi yang menggabungkan dunia nyata dengan elemen digital. 
+Dengan AR, pengguna dapat melihat objek virtual yang ditambahkan ke lingkungan sekitar melalui perangkat seperti smartphone atau kacamata khusus. 
+Teknologi ini digunakan dalam pendidikan, hiburan, dan industri untuk memberikan pengalaman interaktif yang lebih kaya.
+
+Namun, AR masih menghadapi tantangan dalam hal perangkat keras yang mahal dan keterbatasan konten. 
+Selain itu, penggunaan AR dalam jangka panjang bisa menimbulkan masalah kesehatan seperti kelelahan mata. 
+Dengan pengembangan teknologi yang lebih terjangkau dan konten yang relevan, AR berpotensi menjadi bagian dari kehidupan sehari‑hari.

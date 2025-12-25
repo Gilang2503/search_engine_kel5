@@ -1,0 +1,9 @@
+Pembelajaran mesin merupakan salah satu cabang dari kecerdasan buatan yang
+banyak digunakan dalam pengolahan data. Teknologi ini memungkinkan sistem
+komputer untuk belajar dari data tanpa harus diprogram secara eksplisit.
+
+Dalam bidang pendidikan, pembelajaran mesin dapat dimanfaatkan untuk
+menganalisis perilaku belajar mahasiswa, memberikan rekomendasi materi,
+serta meningkatkan kualitas sistem e-learning. Penggunaan algoritma
+pembelajaran mesin membantu pengambilan keputusan berbasis data yang lebih
+akurat dan efisien.

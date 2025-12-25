@@ -1,0 +1,7 @@
+Quantum computing adalah teknologi komputasi generasi baru yang memanfaatkan prinsip mekanika kuantum untuk memproses data. 
+Berbeda dengan komputer klasik, komputer kuantum menggunakan qubit yang mampu berada dalam lebih dari satu keadaan sekaligus. 
+Hal ini memungkinkan pemrosesan data yang jauh lebih cepat dan kompleks, terutama untuk masalah yang sulit diselesaikan oleh komputer tradisional.
+
+Namun, quantum computing masih dalam tahap pengembangan dan menghadapi tantangan besar, seperti kestabilan qubit dan biaya penelitian yang tinggi. 
+Meski begitu, banyak perusahaan teknologi besar yang berinvestasi dalam bidang ini karena potensinya sangat besar. 
+Jika berhasil dikembangkan, quantum computing dapat merevolusi bidang kriptografi, simulasi ilmiah, dan kecerdasan buatan.

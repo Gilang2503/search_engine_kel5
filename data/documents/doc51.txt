@@ -1,0 +1,10 @@
+Big Data merujuk pada kumpulan data dalam jumlah besar yang tidak dapat diolah dengan metode tradisional. 
+Analitik data hadir sebagai solusi untuk mengekstrak informasi berharga dari data tersebut, membantu perusahaan dan organisasi dalam membuat keputusan yang lebih akurat. 
+Dengan big data, tren konsumen dapat diprediksi, risiko bisnis dapat diminimalisasi, dan strategi pemasaran bisa lebih tepat sasaran. 
+Teknologi ini juga digunakan dalam bidang kesehatan, pendidikan, dan pemerintahan untuk meningkatkan kualitas layanan publik.
+
+Namun, pengelolaan big data membutuhkan infrastruktur yang kuat dan sumber daya manusia yang kompeten. 
+Tantangan lain adalah menjaga keamanan data serta memastikan privasi pengguna tetap terlindungi. 
+Tanpa regulasi yang jelas, penggunaan big data bisa menimbulkan masalah etis. 
+Oleh karena itu, penting untuk mengembangkan kebijakan yang mendukung pemanfaatan big data secara bertanggung jawab, 
+sehingga manfaatnya dapat dirasakan secara luas oleh masyarakat.

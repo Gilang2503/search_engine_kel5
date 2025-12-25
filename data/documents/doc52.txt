@@ -1,0 +1,8 @@
+Cloud computing adalah teknologi yang memungkinkan penyimpanan dan pengolahan data dilakukan melalui internet, bukan perangkat lokal. 
+Dengan cloud, perusahaan dapat mengakses data kapan saja dan dari mana saja, tanpa perlu investasi besar dalam infrastruktur fisik. 
+Layanan cloud juga mendukung kolaborasi tim secara real‑time, mempercepat proses bisnis, dan meningkatkan fleksibilitas operasional.
+
+Namun, penggunaan cloud computing juga menimbulkan kekhawatiran terkait keamanan data dan ketergantungan pada penyedia layanan. 
+Jika terjadi gangguan sistem atau serangan siber, data penting bisa terancam. 
+Oleh karena itu, perusahaan harus memilih penyedia cloud yang terpercaya dan menerapkan strategi keamanan tambahan. 
+Dengan langkah ini, cloud computing dapat menjadi solusi yang efektif untuk mendukung transformasi digital.

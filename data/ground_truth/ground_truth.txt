@@ -1,0 +1,20 @@
+kecerdasan buatan: doc7.txt, doc35.txt, doc1.txt
+Kesehatan: doc2.txt, doc3.txt, doc13.txt
+Olahraga: doc4.txt, doc12.txt, doc2.txt
+Sejarah & nasional: doc5.txt, doc6.txt, doc26.txt
+Hiburan & pariwisata: doc7.txt, doc15.txt, doc18.txt
+Pendidikan: doc9.txt, doc11.txt, doc25.txt
+Teknologi: doc10.txt, doc22.txt, doc23.txt
+Lingkungan: doc14.txt, doc83.txt, doc84.txt
+Politik: doc8.txt, doc16.txt, doc98.txt
+Budaya & Seni: doc17.txt, doc94.txt, doc95.txt
+Pertanian: doc19.txt, doc89.txt, doc45.txt
+Transportasi: doc20.txt, doc97.txt, doc83.txt
+Energi: doc21.txt, doc86.txt, doc81.txt
+Usaha/UMKM: doc24.txt, doc27.txt, doc43.txt
+Gaya hidup: doc30.txt, doc4.txt, doc60.txt
+Medsos: doc46.txt, doc98.txt, doc100.txt
+Keuangan: doc37.txt, doc47.txt, doc74.txt
+Alam: doc18.txt, doc49.txt, doc82.txt
+Bisnis: doc76.txt, doc77.txt, doc78.txt
+Film: doc90.txt, doc15.txt, doc26.txt

@@ -1,0 +1,7 @@
+Bioinformatika adalah bidang yang menggabungkan biologi, komputer, dan matematika untuk menganalisis data biologis. 
+Teknologi ini digunakan dalam penelitian genetika, pengembangan obat, dan pemahaman penyakit. 
+Dengan bioinformatika, peneliti dapat mengolah data DNA dalam jumlah besar untuk menemukan pola yang berguna.
+
+Namun, bioinformatika membutuhkan sumber daya komputasi yang besar dan tenaga ahli yang kompeten. 
+Tantangan lain adalah menjaga keamanan data biologis yang sangat sensitif. 
+Dengan dukungan teknologi dan kebijakan yang tepat, bioinformatika dapat menjadi kunci dalam kemajuan ilmu kesehatan dan bioteknologi.

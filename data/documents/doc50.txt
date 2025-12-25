@@ -1,0 +1,9 @@
+Internet of Things (IoT) adalah konsep di mana berbagai perangkat fisik terhubung ke internet dan saling berkomunikasi. 
+Mulai dari sensor rumah pintar, kendaraan, hingga mesin industri, IoT memungkinkan pengumpulan data secara real‑time untuk meningkatkan efisiensi dan kenyamanan hidup. 
+Dengan IoT, rumah bisa dikendalikan dari jarak jauh, sistem transportasi lebih terintegrasi, dan industri mampu memantau produksi secara otomatis. 
+Teknologi ini membuka peluang besar dalam menciptakan ekosistem digital yang lebih cerdas dan responsif terhadap kebutuhan manusia.
+
+Namun, perkembangan IoT juga menghadirkan tantangan serius, terutama dalam hal keamanan data dan privasi pengguna. 
+Semakin banyak perangkat yang terhubung, semakin besar pula risiko serangan siber yang dapat mengganggu sistem. 
+Selain itu, standar interoperabilitas antarperangkat masih menjadi masalah yang harus dipecahkan. 
+Dengan regulasi yang tepat dan pengembangan teknologi keamanan, IoT dapat menjadi fondasi utama dalam membangun smart city dan kehidupan modern yang lebih efisien
